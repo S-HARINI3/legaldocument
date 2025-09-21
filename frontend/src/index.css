@@ -1,0 +1,11 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body { @apply bg-slate-50; }
+.prose { max-width: none; }
+.highlight {
+  background: linear-gradient(90deg,#fff7cc,#ffe6b3);
+  padding: 0.12rem 0.25rem;
+  border-radius: 4px;
+}
